@@ -1,0 +1,7 @@
+streamlit
+deep-translator
+gtts
+streamlit
+deep-translator
+gtts
+streamlit-js-eval
